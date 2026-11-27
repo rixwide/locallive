@@ -26,10 +26,10 @@ If any answer is "no", write an ADR with the fallback (for example local HTTPS) 
 | Check | Windows Chrome | Windows Edge | Notes |
 |---|---|---|---|
 | Mic captured and publishes | Yes (Brave) | | Host toggled the mic; the phone heard it. |
-| Tab audio captured | | | |
+| Tab audio captured | Yes (Brave) | | Shared a browser tab; audio audible on the phone. |
 | Full-screen system audio captured (tick "Share system audio") | Yes (Brave) | | Audible on the phone, 2026-11-27. |
-| Mic and screen audio stay in sync | | | |
-| Echo with speakers | | | |
+| Mic and screen audio stay in sync | Yes (informal) | | Talking video; no noticeable delay reported. Not measured. |
+| Echo with speakers | Echo present | | Laptop speakers feed back into the mic and echo on the phone. Expected; use headphones or keep the mic muted. |
 
 **Non-technical test:** ask one person who has not seen the project to share a screen with sound. Do they find the "Share system audio" box without help? Result: ______
 

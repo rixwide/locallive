@@ -11,6 +11,6 @@
 | R7 | Someone obtains or shares the passkey | Medium | Medium | Passkey or QR required; attempt limits; host can change the passkey; Wi-Fi password; waiting room in v0.4 |
 | R8 | Browser changes break capture or autoplay | Medium | Medium | Four-weekly browser check; isolate browser-specific code |
 | R9 | Upstream media server changes or is no longer maintained | Low | High | Pin the version; coupling limited to the viewer library and token format (ADR-002) |
-| R10 | Echo and feedback annoy the audience | Medium | Low | Echo cancellation defaults; on-screen tips |
+| R10 | Echo and feedback annoy the audience | Medium | Low | Confirmed in S2 with laptop speakers; echo cancellation defaults; on-screen tips to use headphones or mute the mic |
 | R11 | Single maintainer unavailable | Medium | High | Documentation set; small codebase; CI; contributor guide |
 | R12 | Scope creep | High | Medium | Intake process in ROADMAP.md |

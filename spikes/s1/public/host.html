@@ -5,5 +5,13 @@
 <h1>S1 host (open at http://localhost:3000/host.html)</h1>
 <button id="start">Start sharing</button> <button id="mic">Toggle mic</button>
 <pre id="log"></pre>
+<script>
+  if (location.protocol === 'file:') {
+    document.body.innerHTML = '<h1>Open this page through the spike server</h1>' +
+      '<p>Opening the file directly does not work: the browser blocks module scripts on file://.</p>' +
+      '<p>Run <code>spikes\\s1\\start.ps1</code>, then open ' +
+      '<a href="http://localhost:3000/host.html">http://localhost:3000/host.html</a>.</p>';
+  }
+</script>
 <script type="module" src="host.js"></script>
 </body></html>

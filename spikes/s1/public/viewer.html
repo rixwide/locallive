@@ -6,5 +6,14 @@
 <button id="audio" hidden>Tap to hear audio</button>
 <div id="stage"></div>
 <pre id="log"></pre>
+<script>
+  if (location.protocol === 'file:') {
+    document.body.innerHTML = '<h1>Open this page through the spike server</h1>' +
+      '<p>Opening the file directly does not work: the browser blocks module scripts on file://.</p>' +
+      '<p>Run <code>spikes\\s1\\start.ps1</code>, then open ' +
+      '<a href="http://localhost:3000/viewer.html">http://localhost:3000/viewer.html</a> ' +
+      '(on a phone, use the host LAN address instead of localhost).</p>';
+  }
+</script>
 <script type="module" src="viewer.js"></script>
 </body></html>

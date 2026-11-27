@@ -7,7 +7,7 @@ LocalLive lets a host share their screen, screen audio and microphone with peopl
 
 ## Current state
 - Version: 0.0.0. Phase 0 (repository and tooling) done: install, lint, typecheck and tests pass.
-- Phase 1 spikes in progress. S1 passed for HTTP viewing and offline use with one phone on a hotspot (2026-11-27); TCP fallback and capacity are still open. S2 is partly done (mic works); system audio is unchecked. S3 not started. See `docs/SPIKES.md`.
+- Phase 1 spikes in progress. S1 passed on 2026-11-27: HTTP viewing, offline use, ports and TCP fallback with one phone on a hotspot. S2 is partly done (mic works); system audio is unchecked. S3 capacity not started. See `docs/SPIKES.md`.
 - Build plan and decisions: `docs/PRD.md`, `docs/adr/`.
 
 ## How to run and test

@@ -15,7 +15,7 @@ Throw-away experiments. Record every answer here before building Phase 2. Draft 
 |---|---|---|---|
 | 1 HTTP viewer works | Yes | 2026-11-27 | One phone on a phone hotspot (192.168.43.x). Video and audio played over `http://<LAN-IP>:3000`. |
 | 2 Works offline | Yes | 2026-11-27 | Mobile data off, Wi-Fi on, no internet. |
-| 3 TCP fallback works | | | Not tested yet. |
+| 3 TCP fallback works | Yes | 2026-11-27 | Blocked inbound UDP 7882 with a temporary firewall rule. LiveKit switched the viewer from a UDP 7882 pair to a TCP 7881 pair and the viewer stayed connected. |
 | 4 Ports confirmed | Yes | 2026-11-27 | `livekit-server` 1.13.11 logs 7880 HTTP, 7881 TCP, 7882 UDP, matching `docs/ARCHITECTURE.md`. |
 
 If any answer is "no", write an ADR with the fallback (for example local HTTPS) before continuing.

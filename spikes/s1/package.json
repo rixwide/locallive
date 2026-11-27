@@ -1,0 +1,14 @@
+{
+  "name": "locallive-spike-s1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild host.js viewer.js --bundle --format=esm --outdir=public",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "livekit-client": "^2.0.0",
+    "livekit-server-sdk": "^2.0.0"
+  }
+}

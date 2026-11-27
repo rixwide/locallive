@@ -27,7 +27,7 @@ If any answer is "no", write an ADR with the fallback (for example local HTTPS) 
 |---|---|---|---|
 | Mic captured and publishes | Yes (Brave) | | Host toggled the mic; the phone heard it. |
 | Tab audio captured | | | |
-| Full-screen system audio captured (tick "Share system audio") | | | Not confirmed yet. |
+| Full-screen system audio captured (tick "Share system audio") | Yes (Brave) | | Audible on the phone, 2026-11-27. |
 | Mic and screen audio stay in sync | | | |
 | Echo with speakers | | | |
 

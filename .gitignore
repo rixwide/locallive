@@ -8,3 +8,4 @@ release/
 spikes/s1/public/host.js
 spikes/s1/public/viewer.js
 .DS_Store
+.tools/

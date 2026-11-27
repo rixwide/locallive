@@ -65,6 +65,6 @@ Start with [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) and [CONTRIBUTING.md](CONTRI
 
 ## Licence
 
-Apache-2.0. See `LICENSE` (add the standard Apache-2.0 text, or let GitHub add it when you create the repository). Bundled third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Apache-2.0. See [LICENSE](LICENSE). Bundled third-party components are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 LocalLive is not affiliated with LiveKit, Google, Microsoft or any browser vendor.

@@ -6,8 +6,8 @@ Paste or read this first in any new working session, with a collaborator or an A
 LocalLive lets a host share their screen, screen audio and microphone with people in the same room over a local Wi-Fi network, with no internet. Viewers join by QR code or a 6-digit passkey and only watch and listen. Target: up to 100 viewers on a suitable network. Open source (Apache-2.0).
 
 ## Current state
-- Version: 0.0.0. Phase 0 (repository and tooling) in progress.
-- Next: Phase 1 feasibility spikes S1 (network and viewer), S2 (audio), S3 (capacity). See `docs/SPIKES.md`.
+- Version: 0.0.0. Phase 0 (repository and tooling) done: install, lint, typecheck and tests pass.
+- Phase 1 spikes in progress. S1 passed for HTTP viewing and offline use with one phone on a hotspot (2026-11-27); TCP fallback and capacity are still open. S2 is partly done (mic works); system audio is unchecked. S3 not started. See `docs/SPIKES.md`.
 - Build plan and decisions: `docs/PRD.md`, `docs/adr/`.
 
 ## How to run and test

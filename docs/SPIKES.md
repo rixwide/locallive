@@ -13,21 +13,21 @@ Throw-away experiments. Record every answer here before building Phase 2. Draft 
 
 | Question | Result | Date | Notes |
 |---|---|---|---|
-| 1 HTTP viewer works | | | |
-| 2 Works offline | | | |
-| 3 TCP fallback works | | | |
-| 4 Ports confirmed | | | |
+| 1 HTTP viewer works | Yes | 2026-11-27 | One phone on a phone hotspot (192.168.43.x). Video and audio played over `http://<LAN-IP>:3000`. |
+| 2 Works offline | Yes | 2026-11-27 | Mobile data off, Wi-Fi on, no internet. |
+| 3 TCP fallback works | | | Not tested yet. |
+| 4 Ports confirmed | Yes | 2026-11-27 | `livekit-server` 1.13.11 logs 7880 HTTP, 7881 TCP, 7882 UDP, matching `docs/ARCHITECTURE.md`. |
 
 If any answer is "no", write an ADR with the fallback (for example local HTTPS) before continuing.
 
 ## S2: Audio
-**Test on:** Windows Chrome, Windows Edge (then macOS Chrome when available).
+**Test on:** Windows Chrome, Windows Edge (then macOS Chrome when available). First run on 2026-11-27 used Brave (Chromium); Chrome and Edge are still unchecked.
 
 | Check | Windows Chrome | Windows Edge | Notes |
 |---|---|---|---|
-| Mic captured and publishes | | | |
+| Mic captured and publishes | Yes (Brave) | | Host toggled the mic; the phone heard it. |
 | Tab audio captured | | | |
-| Full-screen system audio captured (tick "Share system audio") | | | |
+| Full-screen system audio captured (tick "Share system audio") | | | Not confirmed yet. |
 | Mic and screen audio stay in sync | | | |
 | Echo with speakers | | | |
 

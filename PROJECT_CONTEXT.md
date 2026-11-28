@@ -7,7 +7,8 @@ LocalLive lets a host share their screen, screen audio and microphone with peopl
 
 ## Current state
 - Version: 0.0.0. Phase 0 (repository and tooling) done: install, lint, typecheck and tests pass.
-- Phase 1 spikes in progress. S1 passed on 2026-11-27: HTTP viewing, offline use, ports and TCP fallback with one phone on a hotspot. S2 passed on Brave/Windows: mic, tab audio and full-screen system audio are audible on the phone, A/V sync looks fine, and echo appears with laptop speakers (use headphones or mute). Still to do: Chrome/Edge, the non-technical tester, and S3 capacity. See `docs/SPIKES.md`.
+- Phase 1: S1 passed on 2026-11-27 (HTTP viewing, offline, ports, TCP fallback with one phone on a hotspot). S2 passed on Brave/Windows (mic, tab and system audio audible on the phone, sync fine, echo with laptop speakers). Still open: Chrome/Edge, the non-technical tester, and S3 capacity (needs a router). See `docs/SPIKES.md`.
+- Phase 2: host service has the passkey, `POST /api/token` with per-device and network rate limits, `GET /api/session`, `POST /api/session/rotate`, `GET /api/health`, `GET /api/diagnostics`, LAN detection and the media server supervisor. Covered by tests. Next: Phase 3, the host and viewer pages.
 - Build plan and decisions: `docs/PRD.md`, `docs/adr/`.
 
 ## How to run and test

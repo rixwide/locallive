@@ -4,7 +4,7 @@ Share your screen and your voice with everyone in the room. No internet needed.
 
 LocalLive runs on one computer (the host) connected to a local Wi-Fi network. The host shares a screen, window or browser tab, with sound and microphone. People in the room scan a QR code or type a passkey on their own phones or laptops and watch live.
 
-> **Status: pre-alpha (Phase 0).** Nothing is usable yet. See [docs/ROADMAP.md](docs/ROADMAP.md) for what is coming and [the build plan](docs/PRD.md) for the scope of version 0.1.
+> **Status: pre-alpha (Phase 2).** Nothing is usable yet. See [docs/ROADMAP.md](docs/ROADMAP.md) for what is coming and [the build plan](docs/PRD.md) for the scope of version 0.1.
 
 ## What it is for
 
